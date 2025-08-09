@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>activity 2</title>
+</head>
+<body>
+    <h1>javascript</h1>
+    <button onclick="myFunction()">me</button>
+    <p id="res"></p>
+    <script>
+        function myFunction(){
+            var o=4;
+            var e=3;
+            var a= eval("o+e") + "<br>";
+            var b= eval("4*7") + "<br>";
+            var c= eval("o*e") + "<br>";
+            var result= a+b+c;
+            document.getElementById("res").innerHTML= result;
+        }
+    </script>
+</body>
+</html>
